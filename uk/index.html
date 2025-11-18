@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ua">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../img/title_icon.png" type="image/png" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Резюме | Денис Бунак</title>
+  </head>
+  <body>
+    <!-- Wrapper -->
+    <div class="Wrapper">
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- About me -->
+        <div class="about-me-container">
+          <h1 class="my-name">Денис Бунак</h1>
+          <h2 class="my-profession">Junior Java Developer</h2>
+          <p class="my-decr">
+            Повний амбіцій. Готовий до вдосконалення своїх як технічних так і
+            софт навичок. Відчуваю що програмування це моє та маю велике бажання
+            використати свої знання на реальному проекті. Я зроблю все для
+            досягнення особистого та командного успіху.
+          </p>
+        </div>
+
+        <!-- My projects -->
+        <div class="projects-container">
+          <h3 class="main-content-title">Проекти</h3>
+          <ol class="project-list">
+            <li class="project-item">
+              Rest API URL Shortener
+              <span class="project-item-descr">
+                r .......................[ Spring Boot, Spring Data, Spring MVC,
+                Open API 3.0, JWT, JUnit ]
+                <a
+                  class="project-item-link"
+                  href="https://github.com/Denis43t/UrlShortener.git"
+                  target="_blank"
+                  >Github</a
+                >
+              </span>
+              <p class="project-discriprion">
+                Цей додаток є REST API, написаним з використанням Spring
+                Framework. API може створювати з оригінального URL скорочену
+                URL-адресу, має статистику використання коротких URL та
+                підтримує всі CRUD-операції. У цьому додатку я займався
+                розробкою документації. Документація містила детальний опис усіх
+                ендпоінтів, мала візуальний інтерфейс через Swagger UI.
+                Документація написана за допомогою Swagger Editor для збереження
+                читабельності коду.
+              </p>
+            </li>
+            <li class="project-item">
+              Rest API TODO List
+              <span class="project-item-descr">
+                .......................[ Spring Boot, Spring Data, Spring MVC,
+                Spring Security, JWT, JUnit ]
+                <a
+                  class="project-item-link"
+                  href="https://github.com/BunakDenis/TodoList.git"
+                  target="_blank"
+                  >Github</a
+                >
+                <a
+                  class="project-item-link"
+                  href="https://denis-bunak.gitbook.io/note-api"
+                  target="_blank"
+                  >Documentation</a
+                >
+              </span>
+              <p class="project-discriprion">
+                Spring-додаток, який може зберігати ваші нотатки. Нотатка має
+                заголовок, вміст та дату створення. Для використання цього
+                API-додатку необхідно зареєструватися та авторизуватися в
+                системі. Процедура автентифікації та авторизації реалізована за
+                допомогою Spring Security. Після автентифікації додаток додає
+                токен виключно у Only-cookie з ключем "Authorization". У додатку
+                реалізовано JWTFilter, який перевіряє токен у cookie та
+                авторизує користувача без необхідності входу в систему. Якщо
+                cookie не містить токену, ви будете перенаправлені на сторінку
+                входу. Для нотаток реалізовані всі CRUD-операції. API має
+                документацію, опубліковану на GitBook.
+              </p>
+            </li>
+            <li class="project-item">
+              Комп'юрена гра "Міста"
+              <span class="project-item-descr">
+                .......................[ JavaFX, Collections Framework, Json ]
+                <a
+                  class="project-item-link"
+                  href="https://github.com/DubinaDaniil/findCity.git"
+                  target="_blank"
+                  >Github</a
+                >
+              </span>
+              <p class="project-discriprion">
+                Суть гри полягає в усім відомій грі. Гравець вводить назву
+                Українського населеного пункту, інший гравець повинен ввести
+                назву населеного пункту яка закінчується на останню літеру
+                введеного першим гравцем. Інтерфейс гри написаний на Java FX.
+                Основою бази данних є колекція, яка наповнюється при запуску гри
+                з Json файла.
+              </p>
+            </li>
+          </ol>
+        </div>
+        <!-- Work expierence -->
+        <div class="work-expierence-container">
+          <h3 class="main-content-title">Досвід роботи</h3>
+          <!-- Company 1 -->
+          <div class="work-expierence-place">
+            <h4 class="work-expierence-position">
+              Інженер-землевпорядник
+              <span class="work-expierence-company"
+                >Фізична особа-підприємець</span
+              >
+            </h4>
+            <p class="work-period">Квітень 2020 - до цього часу | Україна</p>
+            <ul class="work-duties-list">
+              <li class="work-duties">
+                Самостійне ведення бухгалтерії та взаємодія з податковою.
+              </li>
+              <li class="work-duties">
+                Виконання всього комплексу землевпорядних робіт на території
+                Чернігівської області.
+              </li>
+              <li class="work-duties">
+                Консультації населення щодо питань земельного права.
+              </li>
+            </ul>
+          </div>
+          <!-- Company 2 -->
+          <div class="work-expierence-place">
+            <h4 class="work-expierence-position">
+              Державний кадастровий реєстратор
+              <span class="work-expierence-company"
+                >Головне управління Держгеокадастру у Чернігівській
+                області</span
+              >
+            </h4>
+            <p class="work-period">Лютий 2017 - Квітень 2020 | Україна</p>
+            <ul class="work-duties-list">
+              <li class="work-duties">
+                Реєстрація земельних ділянок, внесення змін та виправлення
+                помилок в відомостях про земельні ділянки.
+              </li>
+              <li class="work-duties">
+                Консультування та надання правової допомоги громадянам в сфері
+                земельного права.
+              </li>
+              <li class="work-duties">
+                <u>Догягнення:</u> нагороджений почесною грамотою за сумлінну
+                працю, високий професіоналізм і вагомий внесок у реалізацію
+                державної політики в галузі земельних відносин.
+              </li>
+            </ul>
+          </div>
+          <!-- Company 3 -->
+          <div class="work-expierence-place">
+            <h4 class="work-expierence-position">
+              Інженер-землевпорядник
+              <span class="work-expierence-company">
+                Державне підприємство "Центр ДЗК" у Чернігівській області</span
+              >
+            </h4>
+            <p class="work-period">Червень 2012 - Листопад 2015 | Україна</p>
+            <ul class="work-duties-list">
+              <li class="work-duties">
+                Виконання топографо-геодезичних та камеральних робіт.
+              </li>
+              <li class="work-duties">Робота з Gis програмним забезпеченням</li>
+              <li class="work-duties">
+                Взаємодія з органами місцевого самоврядування, органами
+                державної влади та замовниками послуг
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Education -->
+        <div>
+          <h3 class="main-content-title">Освіта</h3>
+          <!-- Education1 -->
+          <div class="education-place">
+            <h4 class="education-university">IT School GoIT</h4>
+            <h5 class="education-university-profecy">Junior Java Developer</h5>
+            <p class="work-period">Березень 2024 - Грудень 2024 | Україна</p>
+          </div>
+          <!-- Education2 -->
+          <div class="education-place">
+            <h4 class="education-university">
+              Чернігівська академія пенітенціарної служби
+            </h4>
+            <h5 class="education-university-profecy">Правознавство</h5>
+            <p class="work-period">Вересень 2018 - Червень 2020 | Україна</p>
+          </div>
+          <!-- Education3 -->
+          <div class="education-place">
+            <h4 class="education-university">
+              Чернігівський регіональний інститут економіки і управління
+            </h4>
+            <h5 class="education-university-profecy">Інженер-землевпорядник</h5>
+            <p class="work-period">Вересень 2012 - Червень 2014 | Україна</p>
+          </div>
+          <!-- Education4 -->
+          <div class="education-place">
+            <h4 class="education-university">
+              Харківський національний унівеситет економіки і управління
+            </h4>
+            <h5 class="education-university-profecy">Інженер-будівельник</h5>
+            <p class="work-period">Вересень 2007 - Червень 2012 | Україна</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <!-- Sidebar -->
+        <img
+          src="../img/myfoto (2).jpg"
+          alt="My photo"
+          width="370px"
+          class="MyFoto"
+        />
+        <!-- Contacts -->
+
+        <div class="Contacts-container">
+          <h3 class="sidebar-title">Контакти</h3>
+          <p class="contacts-item">
+            <a href="tel:+380664988869" class="contacts-number"
+              >+38 066 498 88 69</a
+            >
+          </p>
+          <p class="contacts-item">
+            <a href="mailto:fopbunak@ukr.net" class="contacts-email"
+              >dbunak.ns@gmail.com</a
+            >
+          </p>
+          <p class="contacts-item">
+            <img
+              src="../img/linkedin-icon.svg"
+              alt="linkedin-icon"
+              class="contacts-item-icon"
+            />
+            <a href="https://www.linkedin.com/in/denis-bunak/" target="_blank"
+              >LinkedIn</a
+            >
+          </p>
+          <p class="contacts-item">
+            <img
+              src="../img/telegram-icon.svg"
+              alt="telegram-icon"
+              class="contacts-item-icon"
+            />
+            <a href="https://t.me/dbunakns" target="_blank">Telegram</a>
+          </p>
+          <p class="contacts-item">
+            <img
+              src="../img/github-icon.svg"
+              alt="github-icon"
+              class="contacts-item-icon"
+            />
+            <a href="https://github.com/BunakDenis" target="_blank">Github</a>
+          </p>
+          <p class="contacts-item">
+            <img
+              src="../img/location-icon.png"
+              alt="location-icon"
+              class="contacts-item-icon"
+            />Чернігів, Україна
+          </p>
+        </div>
+        <!-- Tech Skils -->
+        <div class="tech-skills-container">
+          <h3 class="sidebar-title">Технічні навички</h3>
+          <ul class="skills-list">
+            <li class="skills-list-item">
+              <span class="skills-list-text">Java</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">JDBC</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">Servlets</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">GIT</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">SQL</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">Spring</span>
+            </li>
+            <li class="skills-list-item">
+              <span class="skills-list-text">Unit Tests (using Mockito)</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Soft Skills -->
+        <div class="soft-skills-container">
+          <h3 class="sidebar-title">Особистісні навички</h3>
+          <ul class="Soft-skills-list">
+            <li class="soft-skills-list-item">
+              <span class="soft-skills-list-text">Робота в колективі</span>
+            </li>
+            <li class="soft-skills-list-item">
+              <span class="soft-skills-list-text">Постановка цілей</span>
+            </li>
+            <li class="soft-skills-list-item">
+              <span class="soft-skills-list-text">Відкритий до навчання</span>
+            </li>
+            <li class="soft-skills-list-item">
+              <span class="soft-skills-list-text">Нестандартне мислення</span>
+            </li>
+            <li class="soft-skills-list-item">
+              <span class="soft-skills-list-text">Вміння надихати людей</span>
+            </li>
+          </ul>
+        </div>
+        <!-- Languages -->
+        <div class="languages-container">
+          <h3 class="sidebar-title">Мови</h3>
+          <ul class="languages-list">
+            <li class="languages-list-item">
+              <span class="languages-list-text"
+                >Англійська - pre-intermediate</span
+              >
+            </li>
+            <li class="languages-list-item">
+              <span class="languages-list-text">Українська - рідна</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
